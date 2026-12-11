@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Agent / Local / OS
+CLAUDE.md
+AGENTS.md
+.claude/
+.env
+.DS_Store
+.vscode/
+.idea/
